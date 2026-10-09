@@ -11,7 +11,7 @@ Mods=DazedDank
 WorkshopItems=<Workshop ID>
 ```
 
-DazedCore, Dazed Climate and Dazed Utilities: Plumbing are optional. Add them the same way if you want real room temperatures or water lines.
+DazedCore, Dazed Climate and Dazed Plumbing are optional. Add them the same way if you want real room temperatures or water lines.
 
 The sandbox options are set by the host. See [Sandbox options](Sandbox-options).
 

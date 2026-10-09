@@ -53,7 +53,7 @@ Stress, fatigue, hunger and thirst are on the game's 0-1 scale; unhappiness and 
 
 ## Dependency and withdrawal
 
-With **Dependency** on (default):
+With **Dependency Build Rate** above 0 (default 1.0):
 
 - Each dose adds **3 dependency** (0-100) if you also used within the last 30 hours, or about 1 for an occasional smoke. **Dependency Build Rate** multiplies it.
 - After **3 days** without a smoke, dependency starts fading, **5 a day**.

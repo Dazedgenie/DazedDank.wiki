@@ -105,6 +105,6 @@ Plants in a grow room feel the room's climate instead (see [Grow rooms](Grow-roo
 Every plant, in a room or not, also feels its nights in late flower (the second half of flowering, and ripe). Night is 8 PM to 6 AM, or the lights-off hours in a grow room on a timer:
 
 - Nights under 5 C cost 2% yield per hour, up to 25%.
-- Cool nights (5-15 C) can turn buds purple (sandbox **Purple Buds**). See [Breeding and strains](Breeding-and-strains).
+- Cool nights (5-15 C) can turn buds purple. See [Breeding and strains](Breeding-and-strains).
 
 A Dazed Climate frost cover keeps a plant 4 C warmer. With Dazed Climate's own crop frost on, frost at 0 C and below is left to Dazed Climate so it isn't counted twice.

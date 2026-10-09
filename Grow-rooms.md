@@ -82,7 +82,7 @@ With **Light Leaks** on (default), any light that isn't from the room's own lamp
 
 **To seal an opening**, hang a vanilla sheet or curtain on it and draw it shut.
 
-- A **closed door** with no sheet drawn still lets a quarter of a full leak seep round its edges (sandbox **Closed Door Light Leak**, 25% by default, 0 seals closed doors).
+- A **closed door** with no sheet drawn still lets a quarter of a full leak seep round its edges.
 - An **open door** or **uncovered window** leaks fully.
 
 Blackout Curtains are retired: they're no longer craftable. Curtains already hung, or in your bags, still work: **Hang Blackout Curtain** and **Take Down Blackout Curtain** on the door or window.
@@ -105,7 +105,7 @@ The log keeps the last 30 entries: power lost and restored, light schedule and m
 
 ## With Dazed Climate
 
-With **DazedCore** and **Dazed Climate**, a grow room reads its real outdoor air from them, lit lamps warm the room (sandbox **Lamp Heat**), and a running AC cools it.
+With **DazedCore** and **Dazed Climate**, a grow room reads its real outdoor air from them, lit lamps warm the room, and a running AC cools it.
 
 ## Multiplayer
 

@@ -62,7 +62,7 @@ A new cross is named from a place and a word that fits its lean, like "Riverside
 - Places are Knox County towns and real Kentucky towns, from Bardstown to Monkeys Eyebrow.
 - About 2 crosses in 10 lead with a zombie word instead ("Shambler Rush", "Patient Zero Kush"), and about 2 in 10 end on one ("Frankfort Fever").
 - Two parents whose names start with the same place keep it: Knox Kush x Knox Haze gives "Knox ...".
-- The **Strain Name Words** sandbox option picks the word list: original and real strains (default), original words only, or real strains only (Northern Lights, Sour Diesel, Blue Dream and so on).
+- New crosses draw their names from both original words and real strain names (Northern Lights, Sour Diesel, Blue Dream and so on).
 - Names are never reused. A cross that lands on a taken name is numbered, like "Dixie Mist #2".
 
 ## Shapes and colours
@@ -73,11 +73,11 @@ A new cross is named from a place and a word that fits its lean, like "Riverside
 
 Looks only change how the plant looks; the traits do the work. The colour shows on the buds in flower. Inspect shows shape and colour from Agriculture 3.
 
-With **Strain Tint** on (default), each strain also tints its plants slightly: indica leans violet, sativa leans gold.
+Each strain also tints its plants slightly: indica leans violet, sativa leans gold.
 
 ## Purple from cold nights
 
-Separate from the colour gene, a plant can turn purple from the weather (sandbox **Purple Buds**). In late flower (the second half of flowering, and ripe), night hours at **5-15 C** add up. After **12 cold night hours** the plant gets one roll to turn purple: about 15% for a pure sativa, up to 75% for a pure indica.
+Separate from the colour gene, a plant can turn purple from the weather. In late flower (the second half of flowering, and ripe), night hours at **5-15 C** add up. After **12 cold night hours** the plant gets one roll to turn purple: about 15% for a pure sativa, up to 75% for a pure indica.
 
 Purple plants show purple, their buds and joints are named "Purple ..." (unless the strain name already says Purple), and they're worth **5% more** quality. Clones and seeds don't inherit it.
 

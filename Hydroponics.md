@@ -101,15 +101,15 @@ Changing a reservoir with no living plants left on it clears its rot. Inspect sh
 
 ## Power
 
-With **Pumps Need Power** on (default), the air and water pumps need power. Without it, DWC and RDWC roots start to rot and flood tables can't flood. In a grow room, the pumps also stop when the panel loses power.
+With **Grow Gear Needs Power** on (default), the air and water pumps need power. Without it, DWC and RDWC roots start to rot and flood tables can't flood. In a grow room, the pumps also stop when the panel loses power.
 
 ## Away from the grow
 
 While a grow is out of loaded range, its hydro side pauses: reservoirs don't drain, go hungry or rot, and flood tables don't dry. It picks up again when you come back.
 
-## Dazed Utilities: Plumbing
+## Dazed Plumbing
 
-With Dazed Utilities: Plumbing installed, a DWC bucket, XL DWC bucket, RDWC control bucket or flood reservoir can be piped to a water tank from its **Reservoir Water Line** menu.
+With Dazed Plumbing installed, a DWC bucket, XL DWC bucket, RDWC control bucket or flood reservoir can be piped to a water tank from its **Reservoir Water Line** menu.
 
 - A new reservoir takes its first fill from the line.
 - **Change Reservoir** then dumps the old water and the line refills it.

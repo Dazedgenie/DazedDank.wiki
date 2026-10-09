@@ -4,7 +4,7 @@
 Yes. The server runs every plant, and players only see what their Agriculture level allows. See [Multiplayer](Multiplayer).
 
 **Do I need any other mods?**
-No. DazedCore and Dazed Climate (real room temperatures and lamp heat) and Dazed Utilities: Plumbing (water lines to reservoirs and drip tanks) are optional.
+No. DazedCore and Dazed Climate (real room temperatures and lamp heat) and Dazed Plumbing (water lines to reservoirs and drip tanks) are optional.
 
 **Can I add it to an existing save?**
 Yes. Removing it later deletes its items and plants from that save.

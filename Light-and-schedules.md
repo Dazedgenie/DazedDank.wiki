@@ -37,7 +37,7 @@ Each light covers a round zone. A bar lamp lights a zone around every one of its
 - Flood lights stand on the floor and need a clear square. Outdoors they need a generator.
 - Pick a lamp up again with the move-furniture tool.
 
-**Power:** with **Lamps Need Power** on (default), a placed lamp only works on a powered square (grid or generator). In a grow room, the lamps also go dark when the room panel loses power. A lamp item dropped loose on the ground (not placed) also lights plants, with no timer (24/0), and needs power the same way.
+**Power:** with **Grow Gear Needs Power** on (default), a placed lamp only works on a powered square (grid or generator). In a grow room, the lamps also go dark when the room panel loses power. A lamp item dropped loose on the ground (not placed) also lights plants, with no timer (24/0), and needs power the same way.
 
 ## Light timers
 

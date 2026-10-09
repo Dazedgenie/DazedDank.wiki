@@ -40,11 +40,11 @@ The plant's Inspect window shows "Topped" to anyone.
 
 The drip tank waters soil pots for you with a slow drip. It holds each pot at about **70 water**, under the overwatering line, and only uses water as the plants drink.
 
-- **Reach:** in a grow room, every soil pot, grow bag and in-ground cannabis plot in the room. Outside a room, every one within **5 tiles** (sandbox **Drip Irrigation Radius**, 1-15). Hydro containers are left alone.
+- **Reach:** in a grow room, every soil pot, grow bag and in-ground cannabis plot in the room. Outside a room, every one within **5 tiles**. Hydro containers are left alone.
 - **Rate:** a pot gains at most 12 water points an hour. Bringing a dry pot up to 70 takes about 1.4 L.
-- **Tank:** 50 L. Fill it by hand (right-click > **Drip Tank** > **Top Up Reservoir**) or from a Dazed Utilities: Plumbing water line, which tops it up whenever it drops under half.
+- **Tank:** 50 L. Fill it by hand (right-click > **Drip Tank** > **Top Up Reservoir**) or from a Dazed Plumbing water line, which tops it up whenever it drops under half.
 - **Feeding:** **Add Veg Nutrients** or **Add Bloom Nutrients** mixes a bottle into the tank. The drip then feeds each pot once per stage as it waters it, like a hand feeding. The wrong food for a pot's stage still costs care. Topping up with plain water thins the food.
-- **Power:** the pump needs power (sandbox **Pumps Need Power**).
+- **Power:** the pump needs power (sandbox **Grow Gear Needs Power**).
 - In a grow room it shows on the panel with the reservoirs, and as a Drip tile with Auto, Always on and Off under Equipment.
 
 It's floor gear, so it fits under a wall heater, AC or other unit hung up high on the same square.
